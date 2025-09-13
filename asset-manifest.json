@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/net-worth-tracker/static/css/main.4ec64168.css",
-    "main.js": "/net-worth-tracker/static/js/main.c52543d9.js",
-    "static/js/453.bdb838b0.chunk.js": "/net-worth-tracker/static/js/453.bdb838b0.chunk.js",
-    "index.html": "/net-worth-tracker/index.html",
-    "main.4ec64168.css.map": "/net-worth-tracker/static/css/main.4ec64168.css.map",
-    "main.c52543d9.js.map": "/net-worth-tracker/static/js/main.c52543d9.js.map",
-    "453.bdb838b0.chunk.js.map": "/net-worth-tracker/static/js/453.bdb838b0.chunk.js.map"
+    "main.css": "/networth/static/css/main.4ec64168.css",
+    "main.js": "/networth/static/js/main.85b2ee07.js",
+    "static/js/453.bdb838b0.chunk.js": "/networth/static/js/453.bdb838b0.chunk.js",
+    "index.html": "/networth/index.html",
+    "main.4ec64168.css.map": "/networth/static/css/main.4ec64168.css.map",
+    "main.85b2ee07.js.map": "/networth/static/js/main.85b2ee07.js.map",
+    "453.bdb838b0.chunk.js.map": "/networth/static/js/453.bdb838b0.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4ec64168.css",
-    "static/js/main.c52543d9.js"
+    "static/js/main.85b2ee07.js"
   ]
 }
